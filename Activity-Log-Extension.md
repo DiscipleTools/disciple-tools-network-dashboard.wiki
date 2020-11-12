@@ -15,6 +15,9 @@ and a more advanced version here:
 
 ## Basic Actions and Filters Needed
 
+
+## Registering actions to be tracked
+
 ```
 /**
  * REGISTER ACTION
@@ -33,6 +36,10 @@ add_filter( 'dt_network_dashboard_register_actions', function($actions){
 
 Replace the new_action with your unique key and "Label for New Action" with your readable name of the action.
 
+
+***
+
+Catch action in the system and turn them into a movement log entry. Here are two examples, one for a newly created post and one for an updated post.
 
 ```
 /**

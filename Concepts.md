@@ -17,5 +17,5 @@ Design decisions to consider:
 
 The basic connection between two on Disciple Tools sites with a Network Dashboard plugin install is setup through the Site Links system. In this case, any Disciple Tools site can connect to any other Disciple Tools site using three kinds of connection types: (1) Network Dashboard Transfer Both Ways, (2) Network Dashboard Receiving Only and (3) Network Dashboard Sending Only.
 
-
+![Connection Types](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/connection-types.png)
 

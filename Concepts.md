@@ -35,5 +35,14 @@ This structure can also be useful for a multi-org or multi-leadership dashboard.
 
 A final application for this kind of topology is as a combined source for a prayer movement. Specifically using the movement activity log as a way of feeding a prayer network live prayer points in near real time. See [https://zume.vision/maps](https://zume.vision/maps) as an example.
 
+![Zume Last 100 Hours](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/last-100-hours-example.png)
+
+### Organic or Flat Network
+
+The Network Dashboard can be set up in a flat network where each node is receiving and sharing dashboard metrics. In this configuration both sides of the site link connection would select the “Network Dashboard Transfer Both Ways” connection type.
+
+![Flat Network](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/flat-network.png)
+
+
 
 

@@ -4,9 +4,14 @@ Both of these “Incoming” tabs have identical tables. The table columns consi
 
 | Column Name | Description |
 | --- | --- |
-|   |  |
+| ID  | This is the system id of the record that stores all the site configuration. |
+| Site Name  | This is the name provided by the remote site.  |
+| Nickname  | This is an overriding name you can use in your dashboard for clarity on who this team is. You can either clarify the identity of the site or obscure the identity of the site (use an alias) depending on the audience your dashboard has and the security it requires. |
+| Domain | This is the url of the reporting site. |
+| Show in Metrics  | You can either show or hide the sites reporting. By default, the site is set to show. 
 
-|   |  |
-|   |  |
-|   |  |
-|   |  |
+One use case, in which you might hide a site's data, is if you are running a training or development or demo site in your network and you know the data in this site is inaccurate, so you want to remove it from the totals. 
+
+Or if you are running a large number of sites on a multisite server, but a handful of those are inactive sites. You can keep them reporting but hide their inactivity from the dashboard to help with clarity. |
+| Receive Live Activity  |  |
+| Profile  |  |

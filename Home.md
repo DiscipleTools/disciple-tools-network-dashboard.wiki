@@ -13,7 +13,7 @@ Admin Panel
 * [Profile Tab](Profile-Tab)
 * Incoming Tabs
 * Outgoing Tab
-* [System Tab](Admin-:-System-Tab)
+* [System Tab](Admin-Tab---System)
 
 
 

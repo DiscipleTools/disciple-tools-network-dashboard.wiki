@@ -27,7 +27,7 @@ The basic connection between two on Disciple Tools sites with a Network Dashboar
 
 The Network Dashboard can be set up in a hierarchical configuration where you can have a number of Disciple Tools sites sending metric information to a single top Dashboard. The hierarchy network can be built with a multisite or series of single site environments or a combination of both.  Below is an illustration of a hierarchical network.
 
-![Hierarchy Network]( Networks](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/hierarchy.png)
+![Hierarchy Network](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/hierarchy.png)
 
 One of the great uses of the hierarchical network design is leadership oversight and stewardship, while protecting the individual nodes from each other. Some movement environments require the separation of nodes but with the need for leadership to understand activity of the movement at a higher level. 
 

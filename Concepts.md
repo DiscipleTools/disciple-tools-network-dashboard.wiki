@@ -55,6 +55,11 @@ The Multisite Network offers special advantages for organizations with many team
 
 In the Multisite Network you get an additional tab and a few additional sections in the Administrative area. It will also change the “Incoming” tab to “Remote Incoming”. 
 
+![Flat Network](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/multisite-tab-example.jpg)
+
+Who sees what in the multisite setup? Not every site in the multisite has permission to see all sites. Permission is granted by the “Disciple Tools - Multisite” which is installed by the Super Admin for the multisite. Only sites enabled by the Super Admin can see the sites in the multisite server. A single site in the multisite server can still use the Network Dashboard to connect to other sites, even sites on the same multisite server, but the special multisite tabs and tools only appear when the Super Admin enables the Network Dashboard in the “Disciple Tools - Multisite” plugin.
+
+
 
 
 

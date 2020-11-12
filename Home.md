@@ -2,11 +2,12 @@ The Network Dashboard is a major tool for connecting Disciple Tools sites into a
 
 ## Table of Contents
 
-Installation Instructions
+[Installation Instructions](Installing)
 Network Building Concepts
 Security
 User Permissions
 
+## Youtube Walkthrough of the Network Dashboard System
 
 [![Alt text](https://img.youtube.com/vi/Gjt2UvkR13A/0.jpg)](https://www.youtube.com/embed/Gjt2UvkR13A)
 

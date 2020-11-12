@@ -19,3 +19,5 @@ The basic connection between two on Disciple Tools sites with a Network Dashboar
 
 ![Connection Types](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/connection-types.png)
 
+![3 Kinds of Networks](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/3-kinds-of-networks.png)
+

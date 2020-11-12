@@ -17,8 +17,8 @@ and a more advanced version here:
 
 ```
 /**
-* REGISTER ACTIONS (AND CATEGORIES)
-*/
+ * REGISTER ACTION
+ */
 add_filter( 'dt_network_dashboard_register_actions', function($actions){
 
     $actions['new_action'] = array(

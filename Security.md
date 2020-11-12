@@ -6,13 +6,13 @@ The Disciple Tools site contains names, phone numbers, email addresses, location
 
 ![What is Shared](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/what-is-shared.png)
 
-Location Obfuscation
+### Location Obfuscation
 
 One unique system inside Disciple Tools is its Location Grid, which is developed from open source global mapping sets, like GADM and Geonames. This system allows us to abstract personally identifiable longitude and latitude data, and convert it into a standard location identifier. This allows us to send with the network dashboard data only the location identifier which is referenced by the receiving dashboard. 
 This Location Grid system allows us not only to lighten the data transfer between sites and communicate saturation information with greater precision than other obfuscation techniques, it gives a wider framework for the Christian community to use for sharing knowledge of gospel penetration and church saturation across systems.
 To learn more about the Location Grid Project see the open source project hosted on Github. ([https://github.com/DiscipleTools/location-grid-project](https://github.com/DiscipleTools/location-grid-project)) For those interested, this project solves many problems regarding proprietary and expensive geolocation sources provided by the commercial sector.
 
-Identity Obfuscation
+### Identity Obfuscation
 
 As covered above, the Network Dashboard does not share any personal information of any single contact or group or user. All information about contacts, groups, churches and users is aggregated. This includes reducing location precision of personal addresses or event locations to their containing county, states or country referenced by their location grid id.
 

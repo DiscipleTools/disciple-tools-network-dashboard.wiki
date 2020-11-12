@@ -17,6 +17,8 @@ and a more advanced version here:
 
 
 ## Registering actions to be tracked
+`dt_network_dashboard_register_actions`
+ This action registers the action keys that are to be used throughout the system. This is required.
 
 ```
 /**
@@ -39,7 +41,10 @@ Replace the new_action with your unique key and "Label for New Action" with your
 
 ***
 
-Catch action in the system and turn them into a movement log entry. Here are two examples, one for a newly created post and one for an updated post.
+`dt_post_created & dt_post_updated`
+The post_created & post_updated actions fire after a post is created or updated and the action must be filtered to match the intended event. Once the event is identified, the location details can be collected, the data array constructed, and the log inserted.
+
+You can catch any action or filter in the system and turn them into a movement log entry. Here are two examples, one for a newly created post and one for an updated post.
 
 ```
 /**
@@ -97,14 +102,58 @@ add_action( 'dt_post_updated', function( $post_type, $post_id, $initial_fields, 
 
 }, 10, 5 );
 ```
-`dt_network_dashboard_register_actions`
- This action registers the action keys that are to be used throughout the system. This is required.
 
-`dt_post_created & dt_post_updated`
-The post_created & post_updated actions fire after a post is created or updated and the action must be filtered to match the intended event. Once the event is identified, the location details can be collected, the data array constructed, and the log inserted.
+
+***
+
+Build the message for displaying in the activity log
 
 `dt_network_dashboard_build_message`
-This action interprets the key into the message to be displayed. This can be expanded to construct the message.
+This filter interprets the key into the message to be displayed. This can be expanded to construct the message.
+
+```
+add_filter( 'dt_network_dashboard_build_message', function( $activity_log) {
+       /* new_contact */
+        if ( 'new_contact' === $log['action'] ) {
+            $activity_log[$index]['message'] = $log['site_name'] . ' is reporting a new contact.';
+        }
+
+        /* new_church */
+        if ( 'new_church' === $log['action'] ) {
+            $activity_log[$index]['message'] = $log['site_name'] . ' is reporting a new church';
+        }
+}, 10, 1 );
+```
+
 
 `dt_network_dashboard_rebuild_activity`
 This action support the administrative area when the process to rebuild/resync the local database is triggered. Not all events might be able to be recreated, but nearly all that leave an activity log record in the standard  log system.
+
+```
+add_action( 'dt_network_dashboard_rebuild_activity', function(){
+global $wpdb;
+    $site_id = dt_network_site_id();
+
+    /**
+     * New
+     */
+    $training_new = $wpdb->get_results( $wpdb->prepare( "
+                SELECT 
+                   a.object_id as site_object_id, 
+                   'training_new' as action, 
+                   a.hist_time as timestamp
+                FROM $wpdb->dt_activity_log as a
+                LEFT JOIN $wpdb->dt_movement_log as m
+                    ON a.object_id=m.site_object_id
+                    AND m.site_id = %s
+                    AND m.action = 'training_new'
+                WHERE a.object_type = 'trainings' 
+                    AND a.action = 'created'
+                    AND m.id IS NULL
+                ORDER BY a.object_id;", $site_id ),
+        ARRAY_A );
+
+    DT_Network_Activity_Log::local_bulk_insert( $training_new );
+
+}, 10, 1 );
+```

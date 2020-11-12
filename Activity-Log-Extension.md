@@ -40,6 +40,7 @@ Replace the new_action with your unique key and "Label for New Action" with your
 
 
 ***
+## Catch actions and filters and turn them into activity logs
 
 `dt_post_created & dt_post_updated`
 The post_created & post_updated actions fire after a post is created or updated and the action must be filtered to match the intended event. Once the event is identified, the location details can be collected, the data array constructed, and the log inserted.
@@ -106,7 +107,7 @@ add_action( 'dt_post_updated', function( $post_type, $post_id, $initial_fields, 
 
 ***
 
-Build the message for displaying in the activity log
+Build the message for displaying in the activity log## 
 
 `dt_network_dashboard_build_message`
 This filter interprets the key into the message to be displayed. This can be expanded to construct the message.
@@ -125,6 +126,9 @@ add_filter( 'dt_network_dashboard_build_message', function( $activity_log) {
 }, 10, 1 );
 ```
 
+
+***
+Rebuild activity log from Admin panel (optional)## 
 
 `dt_network_dashboard_rebuild_activity`
 This action support the administrative area when the process to rebuild/resync the local database is triggered. Not all events might be able to be recreated, but nearly all that leave an activity log record in the standard  log system.

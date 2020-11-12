@@ -8,6 +8,7 @@ The Network Dashboard is a major tool for connecting Disciple Tools sites into a
 * [Network Building Concepts](Concepts)
 * [Security](Security)
 * [User Permissions](Permissions)
+* [Terms and Types of Data Shared](Terms-and-Types-of-Data-Shared)
 
 **Admin Panel**
 * [Profile Tab](Profile-Tab)

@@ -5,3 +5,11 @@ In groups where there are high security concerns, the multiplier roles will ofte
 | Role | Can See the Network Dashboard |
 | --- | --- |
 | Administrator | Yes |
+| Strategist | Yes |
+| Dispatcher | Yes |
+| Digital Responder | No |
+| Partner | No |
+| Disciple.Tools Admin | Yes |
+| Multiplier | No |
+| Registered | No |
+| Network Dashboard Viewer | Yes |

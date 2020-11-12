@@ -16,6 +16,9 @@ and a more advanced version here:
 ## Basic Actions and Filters Needed
 
 ```
+/**
+* REGISTER ACTIONS (AND CATEGORIES)
+*/
 add_filter( 'dt_network_dashboard_register_actions', function($actions){
 
     $actions['new_action'] = array(

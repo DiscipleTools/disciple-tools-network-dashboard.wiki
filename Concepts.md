@@ -35,13 +35,26 @@ This structure can also be useful for a multi-org or multi-leadership dashboard.
 
 A final application for this kind of topology is as a combined source for a prayer movement. Specifically using the movement activity log as a way of feeding a prayer network live prayer points in near real time. See [https://zume.vision/maps](https://zume.vision/maps) as an example.
 
-![Zume Last 100 Hours](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/last-100-hours-example.png)
+![Zume Last 100 Hours](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/last-100-hours-example.jpg)
 
 ### Organic or Flat Network
 
 The Network Dashboard can be set up in a flat network where each node is receiving and sharing dashboard metrics. In this configuration both sides of the site link connection would select the “Network Dashboard Transfer Both Ways” connection type.
 
 ![Flat Network](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/flat-network.png)
+
+![Flat Network](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/flat-network-icons.png)
+
+One of the great values of the flat network is solidarity. When you have communities of movement practitioners working in the same geography, as in the same country or the same city, you can combine dashboards for solidarity and movement insight, yet without sharing the same Disciple Tools site. This allows for independence in priorities and efforts, while encouraging a shared dashboard.
+
+### Multisite Network
+
+The Multisite Network implementation is less about the topology of the network and more about managing a large number of Disciple Tools systems and efficiently collecting those sites activity into a single of multiple dashboards. See the section in Installation labeled “Advanced Multisite Configuration Steps” for technical details on setting up a multisite.
+
+The Multisite Network offers special advantages for organizations with many teams, collective efforts where you have a limited amount of technical support and one technical team is willing to serve many field teams, or you are planning a Dashboard for more than 50-100 sites. (The site link system begins to feel the server to server collection strain at around 50 sites and collection success rate will be unstable after 100 sites).
+
+In the Multisite Network you get an additional tab and a few additional sections in the Administrative area. It will also change the “Incoming” tab to “Remote Incoming”. 
+
 
 
 

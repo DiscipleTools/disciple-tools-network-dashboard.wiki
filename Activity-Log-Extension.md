@@ -33,6 +33,63 @@ add_filter( 'dt_network_dashboard_register_actions', function($actions){
 
 Replace the new_action with your unique key and "Label for New Action" with your readable name of the action.
 
+
+```
+/**
+ * CREATE LOG
+ */
+add_action( 'dt_post_created', function( $post_type, $post_id, $initial_fields ) {
+
+    /* new_contact */
+    if ( $post_type === 'contacts' ) {
+
+        $location = DT_Network_Activity_Log::get_location_details( $post_id );
+        $data = array(
+            array(
+                'site_id' => dt_network_site_id(),
+                'site_object_id' => $post_id,
+                'action' => 'new_contact',
+                'category' => '',
+                'location_type' => $location['location_type'], // id, grid, lnglat, no_location
+                'location_value' => $location['location_value'],
+                'payload' => array(
+                    'language' => get_locale(),
+                ),
+                'timestamp' => time()
+            )
+        );
+
+        DT_Network_Activity_Log::insert_log( $data );
+    }
+
+}, 10, 3 );
+
+add_action( 'dt_post_updated', function( $post_type, $post_id, $initial_fields, $existing_post, $post ) {
+
+    /* check if contact was created through the baptized_by contact create widget */
+    if ( $post_type === 'contacts' && isset( $initial_fields['baptized_by'] ) ) {
+
+        $location = DT_Network_Activity_Log::get_location_details( $post_id );
+        $data = array(
+            array(
+                'site_id' => dt_network_site_id(),
+                'site_object_id' => $post_id,
+                'action' => 'new_baptism',
+                'category' => '',
+                'location_type' => $location['location_type'], // id, grid, lnglat, no_location
+                'location_value' => $location['location_value'],
+                'payload' => array(
+                    'language' => get_locale(),
+                ),
+                'timestamp' => time()
+            )
+        );
+
+        DT_Network_Activity_Log::insert_log( $data );
+    }
+
+}, 10, 5 );
+```
 `dt_network_dashboard_register_actions`
  This action registers the action keys that are to be used throughout the system. This is required.
 

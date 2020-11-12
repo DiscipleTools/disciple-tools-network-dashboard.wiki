@@ -23,8 +23,10 @@ The Network Dashboard creates a combined dashboard for multiple Disciple Tools s
 * [System Tab](System-Tab)
 
 
+***
 
-## Youtube Walkthrough of the Network Dashboard System
+
+## Network Dashboard Youtube Walkthrough
 
 [![Alt text](https://img.youtube.com/vi/Gjt2UvkR13A/0.jpg)](https://www.youtube.com/embed/Gjt2UvkR13A)
 

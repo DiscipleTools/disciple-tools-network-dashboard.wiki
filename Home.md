@@ -10,10 +10,10 @@ The Network Dashboard is a major tool for connecting Disciple Tools sites into a
 * [User Permissions](Permissions)
 
 **Admin Panel**
-* [Profile Tab](Profile Tab)
-* [Incoming Tabs](Incoming Tabs)
-* [Outgoing Tab](Outgoing Tab)
-* [System Tab](System Tab)
+* [Profile Tab](Profile-Tab)
+* [Incoming Tabs](Incoming-Tabs)
+* [Outgoing Tab](Outgoing-Tab)
+* [System Tab](System-Tab)
 
 
 

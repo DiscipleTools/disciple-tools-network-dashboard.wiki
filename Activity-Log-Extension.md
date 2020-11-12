@@ -10,6 +10,10 @@ and a more advanced version here:
 
 [/logging/log-new-posts.php](https://github.com/DiscipleTools/disciple-tools-network-dashboard/blob/master/logging/log-new-posts.php)
 
+or this example from the Disciple Tools Training plugin
+
+[https://github.com/DiscipleTools/disciple-tools-training/blob/master/includes/movement-log-training.php](https://github.com/DiscipleTools/disciple-tools-training/blob/master/includes/movement-log-training.php)
+
 
 ***
 

@@ -20,7 +20,7 @@ The Network Dashboard creates a combined dashboard for multiple Disciple Tools s
 * [Outgoing Tab](Outgoing-Tab)
 * [System Tab](System-Tab)
 
-** Developer Extensions **
+**Developer Extensions**
 * [Activity Log Extension](Activity-Log-Extension)
 
 ***

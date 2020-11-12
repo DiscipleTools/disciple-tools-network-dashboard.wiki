@@ -13,7 +13,7 @@ and a more advanced version here:
 
 ***
 
-## Basic Actions and Filters Needed
+
 
 
 ## Registering actions to be tracked

@@ -10,7 +10,7 @@ Big Picture
 * [User Permissions](Permissions)
 
 Admin Panel
-* [Profile Tab](Admin-:-Profile-Tab)
+* [Profile Tab](Admin: Profile Tab)
 * Incoming Tabs
 * Outgoing Tab
 * System Tab

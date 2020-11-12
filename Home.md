@@ -2,9 +2,7 @@ The Network Dashboard is a Disciple Tools power tool!
 
 The Network Dashboard creates a combined dashboard for multiple Disciple Tools systems. It offers an "out of the box" dashboard of activity and movement progress that can be shared safely between Disciple Tools partners. 
 
-
 ***
-
 
 ## Table of Contents
 **Installation**
@@ -22,6 +20,8 @@ The Network Dashboard creates a combined dashboard for multiple Disciple Tools s
 * [Outgoing Tab](Outgoing-Tab)
 * [System Tab](System-Tab)
 
+** Developer Extensions **
+* [Activity Log Extension](Activity-Log-Extension)
 
 ***
 

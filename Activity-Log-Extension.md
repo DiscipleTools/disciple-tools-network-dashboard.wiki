@@ -16,17 +16,19 @@ and a more advanced version here:
 ## Basic Actions and Filters Needed
 
 ```
-add_action( 'dt_network_dashboard_register_actions', function($actions){
+add_filter( 'dt_network_dashboard_register_actions', function($actions){
 
-$actions['generation_pre-group'] = array(
-        'key' => 'generation_pre-group',
-        'label' => 'Pre-Group Generations',
+    $actions['new_action'] = array(
+        'key' => 'new_action',
+        'label' => 'Label For New Action',
         'message_pattern' => array()
     );
     return $action
 }
 , 10, 1 );
 ```
+
+Replace the new_action with your unique key and "Label for New Action" with your readable name of the action.
 
 `dt_network_dashboard_register_actions`
  This action registers the action keys that are to be used throughout the system. This is required.

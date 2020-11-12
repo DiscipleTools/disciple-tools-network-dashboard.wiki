@@ -23,6 +23,10 @@ These two utility boxes provide the same resources. The local site is separated 
 
 **Note: The following sections of the system tab are primarily for troubleshooting. They provide system information and database health information.**
 
+
+***
+
+
 ## Activity Keys and Counts
 
 The activity keys and totals is a simple system health tool. It shows the registered movement events (keys) that are being logged by the system and how many are logged by the local system and how many from other systems.
@@ -31,29 +35,56 @@ If a plugin has registered to log activities to the movement log (like the train
 
 Additionally, a table with the current Sites, Site IDs, Network Dashboard profile storage ids, and Site Link record ids are listed for diagnostics purposes. These tables can be ignored unless troubleshooting.
 
+
+***
+
+
 ## System Utilities
 
 These are basic troubleshooting tools for local system health and network activity.
 
 **Trigger Sites Button**
+
 > You can use this button to quickly tell your system to visit all the sites you are connected to. It basically sends a ping to wake up and trigger all connected sites in the network.
 
 > If there are a few sites in your network that do not have a lot of activity, and if they have not had a sign on in a few days, the activity log and snapshot might not have been triggered to build.
 
 
 **Rebuild Migrations Button**
+
 > This is also a troubleshooting button. Migrations are background upgrades to the database. If for some reason, a migration has fallen behind or gotten stuck, you can force the system to reset and rerun migration changes.
+
+
+
+***
 
 ## Collection Schedule
 
 This section lists the “cron jobs” that run in the background in the mornings. Again this is a diagnostic tool that allows you to see what tasks are running and when they will run next. You can also reset and re-spawn one of the scheduled tasks.
 
 **Next Collection**
+
 > This column will tell you when the next time this event will run.
+
 **Collection Name**
+
 > The name of the scheduled action.
+
 **Schedule Definition**
+
 > These should be set to daily collection every 24 hours (1440 minutes). This defines when to reschedule the next event after an event has run.
+
 **Delete and Re-spawn Button**
+
 > This is a non-destructive process. It just deletes the current scheduled task and forces it to rerun. This is helpful if somehow a task has scheduled itself twice. 
+
+
+***
+
+
+## Cron Logs
+
+A final piece of the diagnostic tools are the links to the cron logs that are written every day when the processes run. Errors as well as successes are logged here for review.
+
+
 

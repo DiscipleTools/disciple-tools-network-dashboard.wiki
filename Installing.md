@@ -1,5 +1,3 @@
-# INSTALLING
-
 ## Basic Plugin Installation Steps
 
 1. Download the plugin .zip file from https://disciple.tools/plugins/network-dashboard/

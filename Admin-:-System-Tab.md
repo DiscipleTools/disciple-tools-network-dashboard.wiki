@@ -10,7 +10,6 @@ These two utility boxes provide the same resources. The local site is separated 
 
 **Snapshot**
 > The snapshot column lists the date and status of the last snapshot generated.
-
 > The “Refresh Snapshot” button will delete the current snapshot and rebuild it.
 
 **Activity**

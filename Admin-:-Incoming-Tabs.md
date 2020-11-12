@@ -1,6 +1,6 @@
-## Multisite Incoming Tab (Multisite Only) and Incoming Tab (Remote Incoming)
+## Incoming Tab (Remote Incoming) and Multisite Incoming Tab (Multisite Only)
 
-Both of these “Incoming” tabs have identical tables. The table columns consist of the following:
+The Multisite Incoming tab only appears if you are on a multisite and are approved in the Disciple Tools - Multisite plugin. Both of these “Incoming” tabs have identical tables. The table columns consist of the following:
 
 | Column Name | Description |
 | --- | --- |

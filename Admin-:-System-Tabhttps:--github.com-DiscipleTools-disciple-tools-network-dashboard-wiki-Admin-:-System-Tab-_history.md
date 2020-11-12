@@ -21,6 +21,9 @@ These two utility boxes provide the same resources. The local site is separated 
 
 > The movement activity log is built from a system log in the core of Disciple Tools. The system log records all database changes and events in the system, but is not user readable. This is why the movement_log is built from just specific activities that mark progress and setback from a movement perspective.
 
+
+***
+
 **Note: The following sections of the system tab are primarily for troubleshooting. They provide system information and database health information.**
 
 

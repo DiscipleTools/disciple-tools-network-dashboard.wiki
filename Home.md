@@ -25,7 +25,7 @@ Configure the Network Tab. By default the Network Tab is not added to the upper 
 ## Advanced Multisite Configuration Steps
 In addition to the basic steps above, if you are setting up a dashboard on a multisite server and want to use the dashboard to see other sites on the multisite server, then a few more steps are required. The Network Dashboard plugin can be run on a multisite server without enabling any of the following. These next steps are optional and depend on the purpose of the network design.
 
-Activate Network Dashboard for the Network
+**Activate Network Dashboard for the Network**
 
 1. Go to the Network administration area of the multisite. This is often listed at the top of the admin area as My Sites > Network, or alternatively (usually found at {sitename}/wp-admin/network/).
 1. Navigate to the plugins section.
@@ -33,7 +33,7 @@ Activate Network Dashboard for the Network
 1. This will enable the Network Dashboard for all Disciple Tools sites in the network, but will not add the “Network” tab to the upper bar of those sites, unless the site administrator enables it.
 1. After this step, it is recommended to open each site to the login page which will trigger the database migration. Or, which is highly recommended, install the following plugin and use the triggering tool on its home page.
 
-Install and Configure the Disciple Tools Multisite helper utility
+**Install and Configure the Disciple Tools Multisite helper utility**
 
 1. To enable multisite view within the Network Dashboard, you must install the additional helper plugin called “Disciple Tools - Multisite” in the multisite network administrative area and you must be a Super Admin in the Multisite to do this.
 1. Download the “Disciple Tools - Multisite” plugin from https://disciple.tools/plugins/multisite/ and save this .zip file to your computer.

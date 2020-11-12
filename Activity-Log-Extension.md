@@ -107,7 +107,7 @@ add_action( 'dt_post_updated', function( $post_type, $post_id, $initial_fields, 
 
 ***
 
-Build the message for displaying in the activity log## 
+## Build the message for displaying in the activity log
 
 `dt_network_dashboard_build_message`
 This filter interprets the key into the message to be displayed. This can be expanded to construct the message.
@@ -128,7 +128,7 @@ add_filter( 'dt_network_dashboard_build_message', function( $activity_log) {
 
 
 ***
-Rebuild activity log from Admin panel (optional)## 
+## Rebuild activity log from Admin panel (optional)
 
 `dt_network_dashboard_rebuild_activity`
 This action support the administrative area when the process to rebuild/resync the local database is triggered. Not all events might be able to be recreated, but nearly all that leave an activity log record in the standard  log system.

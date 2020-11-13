@@ -35,7 +35,7 @@ add_filter( 'dt_network_dashboard_register_actions', function($actions){
         'label' => 'Label For New Action',
         'message_pattern' => array()
     );
-    return $action
+    return $actions;
 }
 , 10, 1 );
 ```

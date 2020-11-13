@@ -1,6 +1,6 @@
 ## Extend the Activity Log and Track More Events
 
-The activity log has a default set of activities that it tracks, but the activity log has been designed to be extended in a number of was so that groups could identify and track their own movement activities. There are 5 filters/actions that are required to do this. 
+The activity log has a default set of activities that it tracks, but the activity log has been designed to be extended in a number of ways so that groups could identify and track their own movement activities. There are 5 filters/actions that are required to do this. 
 
 You can find a model inside the plugin code here: 
 

@@ -1,6 +1,6 @@
 ![header](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-network-dashboard/master/documentation/network-dashboard-icon.png)
 
-The Network Dashboard is a Disciple.Tools power tool!
+__The Network Dashboard is a Disciple.Tools power tool!__
 
 The Network Dashboard creates a combined dashboard for multiple Disciple.Tools systems. It offers an "out of the box" dashboard of activity and movement progress that can be shared safely between Disciple.Tools partners. 
 

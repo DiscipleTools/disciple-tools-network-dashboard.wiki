@@ -2,7 +2,7 @@ Implementing the Network Dashboard requires some consideration on the design and
 
 Additionally, issues of security, types of data shared, link building, server options, and background tasks that do the network synchronization are covered in the sections below.
 
-## Designing Your Network
+# Designing Your Network
 
 There are a couple basic network designs that the Network Dashboard plugin supports, and since you can have multiple Network Dashboard connections you can achieve a combination of all the following without conflict.
 

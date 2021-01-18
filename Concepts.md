@@ -16,7 +16,8 @@ Design decisions to consider:
 # 3 Kinds of Supported Networks
 
 1. Hierarchy Network
-2. 
+1. Organic or Flat Network
+1. Multisite Network
 
 ![3 Kinds of Networks](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/3-kinds-of-networks.png)
 

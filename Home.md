@@ -22,9 +22,10 @@ The Network Dashboard creates a combined dashboard for multiple Disciple.Tools s
 * [Outgoing Tab](Outgoing-Tab)
 * [System Tab](System-Tab)
 
-**Developer Extensions**
-* [Activity Log Extension](Activity-Log-Extension)
+**Activity Log**
+* [Adding New Log Items](Activity-Log-Extension)
 * [Classification (Categories and Actions)](Classification-(Categories-and-Actions))
+* [Collection Strategy](Collection-Strategy)
 
 ***
 

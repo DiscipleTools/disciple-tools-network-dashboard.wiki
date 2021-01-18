@@ -1,6 +1,3 @@
-# Classification (Categories and Actions)
-[Return to TOC](../README.md)
-
 One challenge with consistent classification is POV ( point of view ). The same baptism can be reported
 from the point of view of the spiritual journey of the baptized person, or the spiritual journey of 
 the leader who has baptized someone. In traditional church with paid leadership, you expect the leader

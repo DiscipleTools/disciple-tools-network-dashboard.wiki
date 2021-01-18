@@ -1,3 +1,5 @@
+Classification is a key issue in storing and then displaying logs in the activity log.
+
 One challenge with consistent classification is POV ( point of view ). The same baptism can be reported
 from the point of view of the spiritual journey of the baptized person, or the spiritual journey of 
 the leader who has baptized someone. In traditional church with paid leadership, you expect the leader

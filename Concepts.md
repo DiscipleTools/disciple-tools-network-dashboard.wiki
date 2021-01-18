@@ -15,9 +15,14 @@ Design decisions to consider:
 
 # 3 Kinds of Supported Networks
 
+1. Hierarchy Network
+2. 
+
 ![3 Kinds of Networks](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/3-kinds-of-networks.png)
 
-# (1) Hierarchical Network
+1. Hierarchical Network
+2. Organic or Flat Network
+3. Multisite Network
 
 The Network Dashboard can be set up in a hierarchical configuration where you can have a number of Disciple Tools sites sending metric information to a single top Dashboard. The hierarchy network can be built with a multisite or series of single site environments or a combination of both.  Below is an illustration of a hierarchical network.
 

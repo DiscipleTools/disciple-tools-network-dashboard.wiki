@@ -31,6 +31,7 @@ __The Network Dashboard is a Disciple.Tools power tool!__
 * [Adding New Log Items](Activity-Log-Extension)
 * [Classification (Categories and Actions)](Classification-(Categories-and-Actions))
 * [Collection Strategy](Collection-Strategy)
+* [Cron Collection Schedule](Cron-Collection-Schedule)
 
 ***
 

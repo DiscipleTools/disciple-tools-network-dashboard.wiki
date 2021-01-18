@@ -8,7 +8,8 @@ __The Network Dashboard is a Disciple.Tools power tool!__
 
 ***
 
-## Table of Contents
+## Documentation Contents
+
 **Installation**
 * [Installation Instructions](Installing)
 

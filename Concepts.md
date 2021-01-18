@@ -19,11 +19,11 @@ The basic connection between two on Disciple Tools sites with a Network Dashboar
 
 ![Connection Types](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/connection-types.png)
 
-## 3 Kinds of Supported Networks
+# 3 Kinds of Supported Networks
 
 ![3 Kinds of Networks](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/3-kinds-of-networks.png)
 
-### Hierarchical Network
+# Hierarchical Network
 
 The Network Dashboard can be set up in a hierarchical configuration where you can have a number of Disciple Tools sites sending metric information to a single top Dashboard. The hierarchy network can be built with a multisite or series of single site environments or a combination of both.  Below is an illustration of a hierarchical network.
 
@@ -37,7 +37,7 @@ A final application for this kind of topology is as a combined source for a pray
 
 ![Zume Last 100 Hours](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/last-100-hours-example.jpg)
 
-### Organic or Flat Network
+# Organic or Flat Network
 
 The Network Dashboard can be set up in a flat network where each node is receiving and sharing dashboard metrics. In this configuration both sides of the site link connection would select the “Network Dashboard Transfer Both Ways” connection type.
 
@@ -47,7 +47,7 @@ The Network Dashboard can be set up in a flat network where each node is receivi
 
 One of the great values of the flat network is solidarity. When you have communities of movement practitioners working in the same geography, as in the same country or the same city, you can combine dashboards for solidarity and movement insight, yet without sharing the same Disciple Tools site. This allows for independence in priorities and efforts, while encouraging a shared dashboard.
 
-### Multisite Network
+# Multisite Network
 
 The Multisite Network implementation is less about the topology of the network and more about managing a large number of Disciple Tools systems and efficiently collecting those sites activity into a single of multiple dashboards. See the section in Installation labeled “Advanced Multisite Configuration Steps” for technical details on setting up a multisite.
 

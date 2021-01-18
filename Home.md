@@ -24,7 +24,7 @@ The Network Dashboard creates a combined dashboard for multiple Disciple.Tools s
 
 **Developer Extensions**
 * [Activity Log Extension](Activity-Log-Extension)
-* [Activity Log Classification](Acivity-Log-Classification)
+* [Classification (Categories and Actions)](Classification-(Categories-and-Actions))
 
 ***
 

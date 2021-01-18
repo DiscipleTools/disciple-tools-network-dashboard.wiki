@@ -35,8 +35,15 @@ __The Network Dashboard is a Disciple.Tools power tool!__
 
 ***
 
+# Videos
 
-## Version 2.0 - Walk-through
+#### Version 2.0 - Video Walk-through
 
-[![Alt text](https://img.youtube.com/vi/Gjt2UvkR13A/0.jpg)](https://www.youtube.com/watch?v=Gjt2UvkR13A)
+[![Alt text](https://img.youtube.com/vi/Gjt2UvkR13A/maxresdefault.jpg)](https://www.youtube.com/watch?v=Gjt2UvkR13A)
+[View Video](https://www.youtube.com/watch?v=Gjt2UvkR13A)
+
+#### Site-to-Site Linking Walk-through
+
+[![Alt text](https://img.youtube.com/vi/kDw1RYRg9VA/maxresdefault.jpg)](https://www.youtube.com/watch?v=kDw1RYRg9VA)
+[View Video](https://www.youtube.com/watch?v=kDw1RYRg9VA)
 

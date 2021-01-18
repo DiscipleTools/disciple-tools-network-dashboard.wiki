@@ -15,7 +15,7 @@ When live reporting is enabled, the activity log is not included in the daily cr
 Network Dashboard will check if live reporting is expected, and if so it will look to the movement_log for information submitted by
 the site.
 
-NOTE: If the Network Dashboard is primarily used for leadership insight and/or network solidarity, then the cron process
+> NOTE: If the Network Dashboard is primarily used for leadership insight and/or network solidarity, then the cron process
 should provide enough current information for understanding he movement, but if you are powering a live prayer network
 or some other implementation of leveraging live network activity, then consider the live reporting option. 
 

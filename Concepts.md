@@ -6,7 +6,7 @@ Additionally, issues of security, types of data shared, link building, server op
 
 There are a couple basic network designs that the Network Dashboard plugin supports, and since you can have multiple Network Dashboard connections you can achieve a combination of all the following without conflict.
 
-Design decisions to consider:
+__Design decisions to consider:__
 
 1. What security challenges and vulnerabilities do you face?
 1. How much trust is in your network between partners? 

@@ -1,14 +1,11 @@
-# Activity Log Collection
-[Return to TOC](../README.md)
-
 
 Activity Log has two modes of collection: Standard Cron Collection and Live Reporting.
 
-### 1. Standard Cron Collection
+## 1. Standard Cron Collection
 In the standard cron collection, the activity log is included in the daily snapshot. In this collection,
 only standard prayer events from the local Disciple Tools system are included and some statistical arrays.
 
-### 2. Live Reporting
+## 2. Live Reporting
 The Live Reporting is a mode that can be enabled in the admin area of the Network Dashboard. This adds a live reporting for real-time 
 activity. Instead of relying on the cron process, the hooks POST immediately to the receiving Network Dashboard. This is
 a reasonable and exciting option to enable in many network configurations, but where many dashboards being reported too the 

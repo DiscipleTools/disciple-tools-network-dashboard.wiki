@@ -13,12 +13,6 @@ Design decisions to consider:
 1. Are you connecting just a few sites (<25), or will you expect over 100?
 1. What is the goal of sharing?
 
-### Single Disciple Tools Server Connections
-
-The basic connection between two on Disciple Tools sites with a Network Dashboard plugin install is setup through the Site Links system. In this case, any Disciple Tools site can connect to any other Disciple Tools site using three kinds of connection types: (1) Network Dashboard Transfer Both Ways, (2) Network Dashboard Receiving Only and (3) Network Dashboard Sending Only.
-
-![Connection Types](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/connection-types.png)
-
 # 3 Kinds of Supported Networks
 
 ![3 Kinds of Networks](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/3-kinds-of-networks.png)
@@ -59,6 +53,11 @@ In the Multisite Network you get an additional tab and a few additional sections
 
 Who sees what in the multisite setup? Not every site in the multisite has permission to see all sites. Permission is granted by the “Disciple Tools - Multisite” which is installed by the Super Admin for the multisite. Only sites enabled by the Super Admin can see the sites in the multisite server. A single site in the multisite server can still use the Network Dashboard to connect to other sites, even sites on the same multisite server, but the special multisite tabs and tools only appear when the Super Admin enables the Network Dashboard in the “Disciple Tools - Multisite” plugin.
 
+# Types of Connections
+
+The basic connection between two on Disciple Tools sites with a Network Dashboard plugin install is setup through the Site Links system. In this case, any Disciple Tools site can connect to any other Disciple Tools site using three kinds of connection types: (1) Network Dashboard Transfer Both Ways, (2) Network Dashboard Receiving Only and (3) Network Dashboard Sending Only.
+
+![Connection Types](https://github.com/DiscipleTools/disciple-tools-network-dashboard/raw/master/documentation/files/images/connection-types.png)
 
 
 
